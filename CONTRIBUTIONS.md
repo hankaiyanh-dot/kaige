@@ -102,7 +102,36 @@ The branches also contain upstream-maintainer commits that were not on the fork'
 
 These PRs are unmerged. They do not establish full Win32 API coverage, native x86 game execution, a complete game port, a playable Android build or Redmi K60 gameplay compatibility. The README records their dependency chain and validation limits.
 
-## 5. Current contribution status and maintenance notes
+## 5. Team-collaboration contribution
+
+### 医文智链 · 中文随访信息抽取语义归属评测系统
+
+- Repository owner: [maodouxiaozi/yiwen-semantic-eval](https://github.com/maodouxiaozi/yiwen-semantic-eval). This is a collaborator-owned repository, not a personal repository.
+- Verified permission: `write`.
+- Personal branch: [dev/b-core](https://github.com/maodouxiaozi/yiwen-semantic-eval/tree/dev/b-core).
+- Authored commits: 6, dated 2026-11-18 to 2026-11-19.
+- Branch difference from `main` at review time: 6 commits, 30 added files.
+- Role documented in the branch: **B / 02 — data pipeline and system integration**.
+
+Work represented by the six commits and branch contents:
+
+1. Repository inspection and progress / push-verification records.
+2. Baseline data pipeline: dataset import, validation, persistence and test scaffolding.
+3. Integration with A's scoring contract: a dedicated `a_scoring.py` adapter that discovers and calls `validate_dataset`, `validate_prediction` and `score_run`, without copying or replacing A's scoring implementation.
+4. Run import and normalization: preserve `ok`, `parse_error`, `call_error` and `missing` states.
+5. Dataset freeze and provenance: approved-only model input, SHA-256 snapshots, manifests, traceable imports, atomic writes, idempotent scoring and restart recovery.
+6. Fixed service interfaces and A+B integration reports for C's UI layer.
+
+The B handover and integration reports record **28 passing unittest cases** for the final B+A integration revision. The report also records a real-data gate: A's five official sample groups were all still `pending`, so formal dataset preparation was correctly blocked. Tests used a clearly separated synthetic approved fixture; no real-model run was claimed (0 records). A's scoring implementation was imported from the separate `dev/a-data-scoring` branch at `900fdde` for local integration and was not committed as B-owned code.
+
+**Review status:** `dev/b-core` is a collaboration branch, not merged into `main`. The repository currently has a Draft PR #1 from `mimi440` for the separate C/UI work; that PR is not your B contribution and should not be attributed to you. No B pull request was present in the repository's PR list at the time of review.
+
+Evidence:
+- [B handover](https://github.com/maodouxiaozi/yiwen-semantic-eval/blob/dev/b-core/docs/handovers/B_%E4%BA%A4%E4%BB%98%E8%AF%B4%E6%98%8E.md)
+- [A+B integration test report](https://github.com/maodouxiaozi/yiwen-semantic-eval/blob/dev/b-core/docs/progress/B/07_A_B%E8%81%94%E5%90%88%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.md)
+- [B final handover report](https://github.com/maodouxiaozi/yiwen-semantic-eval/blob/dev/b-core/docs/progress/B/09_B%E6%9C%80%E7%BB%88%E4%BA%A4%E4%BB%98%E6%8A%A5%E5%91%8A.md)
+
+## 6. Current contribution status and maintenance notes
 
 | Work | Current status | What can be claimed |
 |---|---|---|
@@ -112,10 +141,11 @@ These PRs are unmerged. They do not establish full Win32 API coverage, native x8
 | nxnative PR #852 | Upstream Draft PR | Submitted benchmark contribution; not merged |
 | nxnative graphics branches | Personal-fork branches | 20 unique authored experimental commits; not merged upstream |
 | NFSMW2012-ARM64 PR #1–#7 | Draft PRs | Experimental code and CI evidence; no completed game port |
+| yiwen-semantic-eval `dev/b-core` | Collaboration branch | 6 authored commits; 28-test B+A integration report; not merged into main |
 
 The personal fork `hankaiyanh-dot/nxnative` is based on an older upstream snapshot. On 2026-11-29, the upstream `seedds/nxnative` main was 1,930 commits ahead of the fork's `main`. Do not merge or rebase old experimental branches mechanically: first compare the affected Metal, host, game-profile and test files against current upstream, then rebuild and rerun acceptance tests.
 
-## 6. Recommended public-facing wording
+## 7. Recommended public-facing wording
 
 Accurate summary for a profile, portfolio or resume:
 
