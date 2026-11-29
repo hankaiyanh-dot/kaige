@@ -27,6 +27,11 @@
 
 - **[seedds/nxnative · PR #852](https://github.com/seedds/nxnative/pull/852)：** 提交 NFS Hot Pursuit Remastered 的 Apple M6 基准测试路线和初始性能记录。当前仍为 Draft，尚未合并；测试结论和限制见 PR 说明。
 
+## 开发与开源贡献记录
+
+- **[CONTRIBUTIONS.md](CONTRIBUTIONS.md)：** 独立作品、nxnative 上游 Draft PR、个人 Fork 图形实验和 NFSMW 研究项目的证据与状态汇总。
+- 所有贡献均区分个人原创、Fork 实验、已提交上游的 PR 与已合并成果；未合并的实验不会标记为上游正式贡献。
+
 ## 仓库结构
 
 ```text
