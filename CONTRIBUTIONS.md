@@ -34,7 +34,7 @@ The v1.6.0 local-analytics candidate is tracked separately in [Draft PR #1](http
 - Submitted implementation: [PR #852](https://github.com/seedds/nxnative/pull/852)
 - Change: 1 commit, 2 files, 45 additions.
 - Contents: a repeatable Grand Ocean Road driving route, starting-state instructions and initial M6 benchmark results.
-- Initial three-run average range: 59.8–59.9 FPS.
+- Initial three-run results: 59.9 / 59.8 / 59.8 FPS.
 
 The maintainer responded positively to the benchmark proposal and asked for one PR containing the route, setup instructions and initial results. The PR is still **Draft and unmerged** as of 2026-11-29; no formal review or approval is recorded. The initial report explicitly discloses in-window screenshot capture, occasional long frames, route-position drift and the absence of a proven cause for all hitches. These figures are not evidence of constant 16.67 ms frame pacing or an M4-to-M6 uplift.
 
