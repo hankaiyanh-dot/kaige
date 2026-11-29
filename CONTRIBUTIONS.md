@@ -143,7 +143,7 @@ Evidence:
 | NFSMW2012-ARM64 PR #1–#7 | Draft PRs | Experimental code and CI evidence; no completed game port |
 | yiwen-semantic-eval `dev/b-core` | Collaboration branch | 6 authored commits; 28-test B+A integration report; not merged into main |
 
-The personal fork `hankaiyanh-dot/nxnative` is based on an older upstream snapshot. On 2026-11-29, the upstream `seedds/nxnative` main was 1,930 commits ahead of the fork's `main`. Do not merge or rebase old experimental branches mechanically: first compare the affected Metal, host, game-profile and test files against current upstream, then rebuild and rerun acceptance tests.
+The personal fork `hankaiyanh-dot/nxnative` is based on an older upstream snapshot. On 2026-11-29, the upstream `seedds/nxnative` main was 1,931 commits ahead of the fork's `main`. Do not merge or rebase old experimental branches mechanically: first compare the affected Metal, host, game-profile and test files against current upstream, then rebuild and rerun acceptance tests.
 
 ## 7. Recommended public-facing wording
 
@@ -152,3 +152,6 @@ Accurate summary for a profile, portfolio or resume:
 > Develops self-contained Canvas-based interactive projects and HTML5 games. Conducts Apple Silicon game-compatibility and graphics experiments, including Metal presentation filtering, spatial resolve, reproducible M6 benchmarks and synthetic regression tests. Has submitted an M6 benchmark contribution to nxnative upstream; the PR remains under review as a Draft. Maintains separate PE32/Android preflight research with explicit test and compatibility boundaries.
 
 Avoid claiming that the nxnative PRs or NFSMW experiments have been merged, that the SSAA work proves a performance uplift, or that a complete NFS game port has been delivered.
+
+
+Latest detail: [2026-11-29 nxnative upstream re-audit](NXNATIVE-UPSTREAM-AUDIT-2026-11-29.md).
