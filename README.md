@@ -26,6 +26,7 @@
 ## 开源协作
 
 - **[seedds/nxnative · PR #852](https://github.com/seedds/nxnative/pull/852)：** 提交 NFS Hot Pursuit Remastered 的 Apple M6 基准测试路线和初始性能记录。当前仍为 Draft，尚未合并；测试结论和限制见 PR 说明。
+- **[maodouxiaozi/yiwen-semantic-eval · dev/b-core](https://github.com/maodouxiaozi/yiwen-semantic-eval/tree/dev/b-core)：** 协作项目中的 B（数据流程与系统整合）开发，6 个署名提交，包含 A 评分适配、数据导入规范化、持久化与 A+B 测试。该分支尚未合并到项目 main，仓库归协作方所有。
 
 ## 开发与开源贡献记录
 
