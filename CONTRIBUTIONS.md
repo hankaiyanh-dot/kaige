@@ -110,7 +110,7 @@ These PRs are unmerged. They do not establish full Win32 API coverage, native x8
 - Verified permission: `write`.
 - Personal branch: [dev/b-core](https://github.com/maodouxiaozi/yiwen-semantic-eval/tree/dev/b-core).
 - Authored commits: 6, dated 2026-11-18 to 2026-11-19.
-- Branch difference from `main` at review time: 6 commits, 30 added files.
+- Branch difference from `main` at review time: 6 commits, 30 added files (+4,352 lines, 0 deletions).
 - Role documented in the branch: **B / 02 — data pipeline and system integration**.
 
 Work represented by the six commits and branch contents:
