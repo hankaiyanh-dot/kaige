@@ -23,6 +23,10 @@
 - **技术栈：** 原生 JavaScript、HTML5 Canvas、CSS、Web Audio API。
 - **许可：** 游戏目录中的 [MIT License](games/nebula-defense/LICENSE) 适用于该游戏目录；不要将其自动视为根目录其他作品的许可证。
 
+## 开源协作
+
+- **[seedds/nxnative · PR #852](https://github.com/seedds/nxnative/pull/852)：** 提交 NFS Hot Pursuit Remastered 的 Apple M6 基准测试路线和初始性能记录。当前仍为 Draft，尚未合并；测试结论和限制见 PR 说明。
+
 ## 仓库结构
 
 ```text
