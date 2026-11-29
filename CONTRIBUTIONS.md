@@ -36,7 +36,9 @@ The v1.6.0 local-analytics candidate is tracked separately in [Draft PR #1](http
 - Contents: a repeatable Grand Ocean Road driving route, starting-state instructions and initial M6 benchmark results.
 - Initial three-run results: 59.9 / 59.8 / 59.8 FPS.
 
-The maintainer responded positively to the benchmark proposal and asked for one PR containing the route, setup instructions and initial results. The PR is still **Draft and unmerged** as of 2026-11-29; no formal review or approval is recorded. The initial report explicitly discloses in-window screenshot capture, occasional long frames, route-position drift and the absence of a proven cause for all hitches. These figures are not evidence of constant 16.67 ms frame pacing or an M4-to-M6 uplift.
+The maintainer responded positively to the benchmark proposal and asked for one PR containing the route, setup instructions and initial results.
+
+A refreshed current-upstream branch was prepared on 2026-11-29: [codex/nfs-m6-bench-upstream-20261129](https://github.com/hankaiyanh-dot/nxnative/tree/codex/nfs-m6-bench-upstream-20261129). It starts from upstream `main` commit `2c3702e`, compares as 3 commits ahead / 0 behind, and changes only the same two files (`README.md` and `bench.tsv`). The current benchmark parser and after-window screenshot default were checked. It is **not yet an upstream PR**: the connected GitHub integration denied creating or updating a new cross-repository PR, and the original PR #852 remains on its older head branch. A current-main M6 rerun is also still outstanding. The PR is still **Draft and unmerged** as of 2026-11-29; no formal review or approval is recorded. The initial report explicitly discloses in-window screenshot capture, occasional long frames, route-position drift and the absence of a proven cause for all hitches. These figures are not evidence of constant 16.67 ms frame pacing or an M4-to-M6 uplift.
 
 ## 3. Personal-fork engineering experiments
 
