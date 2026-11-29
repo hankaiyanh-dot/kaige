@@ -11,7 +11,7 @@
 - **当前正式项目仓库：** [hankaiyanh-dot/nebula-flow](https://github.com/hankaiyanh-dot/nebula-flow)
 - **在线体验：** [GitHub Pages](https://hankaiyanh-dot.github.io/nebula-flow/)
 - **本仓库中的版本：** 根目录 `index.html`，保留 v1.5 RC1 历史网页快照。
-- **发布说明：** 正式 v1.5.0 的源码、网页构建和平台验收记录以独立的 `nebula-flow` 仓库为准。
+- **版本状态：** 正式线上版本仍为 v1.5.0；v1.6.0 本地统计候选版在 [nebula-flow PR #1](https://github.com/hankaiyanh-dot/nebula-flow/pull/1) 中审查，尚未合并或发布。
 
 ### 2. Nebula Defense · 星云防线
 
