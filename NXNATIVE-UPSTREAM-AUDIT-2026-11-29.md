@@ -65,3 +65,19 @@ This benchmark branch is separate from the graphics experiments and remains the 
 4. Treat PR #852 as the next practical upstream contribution: work on a separate branch based on current upstream, then rerun the benchmark route and validation before changing its Draft status.
 
 No upstream repository or collaborator-owned repository was modified during this audit.
+
+
+### Current-base benchmark branch prepared after the audit
+
+On 2026-11-29, a refreshed copy of the M6 benchmark contribution was prepared on the personal fork:
+
+- Branch: [codex/nfs-m6-bench-upstream-20261129](https://github.com/hankaiyanh-dot/nxnative/tree/codex/nfs-m6-bench-upstream-20261129).
+- Starting upstream commit: \`2c3702e913c5a1a66238ce590e8ec8ae9a7c8ee6\`.
+- Current comparison: **3 commits ahead, 0 behind** upstream \`main\`.
+- Exactly two files differ: \`dm/games/010029B0118E8000/README.md\` and \`dm/games/010029B0118E8000/bench.tsv\`.
+- The route row was checked against the current \`scripts/bench.py\` parser (five tab-separated fields, 540-second start, 60-second window). The current script defaults its screenshot to 600.5 seconds, after the measured window; the refreshed README makes this explicit.
+- No new current-main Mac build or M6 benchmark was run. No Actions runs or commit status checks were returned for the latest commit.
+
+The existing upstream [PR #852](https://github.com/seedds/nxnative/pull/852) remains open and Draft with its original head branch \`codex/nfs-m6-bench-20261101\`; the refreshed branch is **not** part of that PR's current diff. The GitHub integration denied creation and metadata updates for a new upstream PR (403, resource not accessible by integration), so no replacement PR was opened and no public comment or review request was posted. Do not claim the refreshed branch has been submitted for maintainer review.
+
+Next required evidence is a current-main Mac build and a repeated M6 run using the after-window screenshot setting. Only then should the refreshed branch be presented as ready for review.
